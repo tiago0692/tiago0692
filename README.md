@@ -41,7 +41,7 @@ I'm a Software Engineering student at **Universidade do Minho**, currently based
 
 ---
 
-## 📫 Let's Connect
+## 📫 Contacts
 
 <p align="left">
   <a href="mailto:tiago2006afonso@gmail.com">
